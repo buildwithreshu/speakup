@@ -1,0 +1,73 @@
+.page {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.catTabs { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.catTab {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.catTab:hover { border-color: var(--indigo); color: var(--indigo2); }
+.catTab.active { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+
+.qCard {
+  text-align: center;
+  padding: 2rem;
+}
+
+.qBadge {
+  display: inline-block;
+  background: rgba(91, 79, 232, 0.18);
+  color: var(--indigo2);
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 12px;
+  margin-bottom: 1rem;
+}
+
+.qText {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--warm);
+  line-height: 1.45;
+  min-height: 56px;
+}
+
+.qCounter {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 1rem;
+}
+
+.qNav { display: flex; gap: 10px; justify-content: center; }
+
+.timerCard { text-align: center; }
+.ratingCard { padding: 1.5rem; }
+.center { text-align: center; }
+
+.savedMsg {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0, 229, 160, 0.12);
+  color: var(--mint);
+  border: 1px solid var(--mint2);
+  border-radius: 8px;
+  padding: 11px 22px;
+  font-size: 14px;
+  font-weight: 500;
+}

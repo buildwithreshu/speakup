@@ -1,0 +1,102 @@
+.page {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.topGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.midGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+@media (max-width: 520px) {
+  .topGrid, .midGrid { grid-template-columns: 1fr; }
+}
+
+.metaLabel {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+.bigNum {
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--warm);
+}
+
+.ringRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.streakDots {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+.dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--faint);
+}
+.dot.done { background: var(--mint); border-color: var(--mint2); }
+.dot.today { background: var(--indigo); border-color: var(--indigo2); }
+
+.barChart {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 90px;
+}
+
+.barWrap {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.bar {
+  width: 100%;
+  background: var(--indigo);
+  border-radius: 4px 4px 0 0;
+  min-height: 4px;
+  transition: height 0.4s ease;
+}
+
+.barLabels {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.barLabel {
+  flex: 1;
+  text-align: center;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.emptyChart {
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  padding: 2rem 0;
+}
